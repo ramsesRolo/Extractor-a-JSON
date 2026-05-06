@@ -1,0 +1,4 @@
+streamlit==1.55.0
+pydantic==2.12.5
+langchain-google-genai==4.2.1
+langchain-core==1.2.22
